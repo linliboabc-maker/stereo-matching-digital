@@ -1,0 +1,22 @@
+name: raftstereo12
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - p7zip
+  - pip
+  - pip:
+    - torch==2.4.1
+    - torchvision==0.19.1
+    - torchaudio==2.4.1
+    - matplotlib
+    - tensorboard
+    - scipy
+    - opencv-python
+    - tqdm
+    - opt-einsum
+    - imageio
+    - scikit-image
